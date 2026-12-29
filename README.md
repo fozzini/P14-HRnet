@@ -4,6 +4,8 @@
 
 🇫🇷 Application de gestion des employés, passée de jQuery à React.
 
+<p dir="rtl">🇸🇦 تطبيق لإدارة سجلات الموظفين، نُقل من jQuery إلى React.</p>
+
 ## Features
 
 - Employee creation form
